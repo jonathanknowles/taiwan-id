@@ -42,6 +42,9 @@ extra-doc-files:
   CHANGELOG.md
   README.md
 
+extra-source-files:
+  data/**/*.golden
+
 common dependency-base
     build-depends:base                      >= 4.17.2.1     && < 4.23
 common dependency-directory
