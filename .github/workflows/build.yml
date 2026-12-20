@@ -32,7 +32,9 @@ jobs:
           - '9.8'
           - '9.10'
           - '9.12'
-          - '9.14'
+          # For now, pin CI to 9.14.1, as building fails with 9.14.2.
+          # See https://github.com/jonathanknowles/taiwan-id/issues/57
+          - '9.14.1'
     steps:
       - name: Checkout
         uses: actions/checkout@v6
