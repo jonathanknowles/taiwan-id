@@ -1,3 +1,7 @@
+# 0.1.1.5
+
+- Added golden test data to the source distribution.
+
 # 0.1.1.4
 
 - Added support for `QuickCheck` version `2.19`.
